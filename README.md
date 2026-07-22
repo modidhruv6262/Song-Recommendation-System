@@ -18,7 +18,24 @@ The user interface features a custom-built, responsive **Aurora Glassmorphism** 
 * **♾️ Infinite Scrolling:** Lazily loads batches of songs using the IntersectionObserver API to ensure zero performance bottlenecks.
 * **🎨 Premium Aurora UI:** Custom CSS architecture featuring frosted glass cards, glowing gradient dividers, and smooth hover animations.
 
+## Screenshots
+
+### 1) Home page
+
+<img width="1905" height="1079" alt="Home" src="https://github.com/user-attachments/assets/3ec22f76-31c9-4223-8880-c8a37a03aacc" />
+
 ---
+
+### 2) Search Recommendation
+
+<img width="1903" height="1078" alt="search_reco" src="https://github.com/user-attachments/assets/e55ca508-6014-4592-bd1a-aed17ec023b7" />
+
+---
+
+### 3) Searched song and recomm song
+
+<img width="1904" height="1074" alt="reco" src="https://github.com/user-attachments/assets/89bc26f2-c42d-4f29-8976-b625da877ad2" />
+
 
 ## 🛠️ Architecture & Tech Stack
 
@@ -60,4 +77,4 @@ python app.py
 ```
 🎉 You're all set! Open your browser and go to http://127.0.0.1:5000 to start exploring music.
 
-**Author:** Dhruv Modi | [GitHub Profile](https://github.com/yourusername)  
+**Author:** Dhruv Modi | [GitHub Profile](https://github.com/modidhruv6262)  
