@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bollywood Music AI</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="hero-container">
+        <h1 class="hero-title">Discover Music</h1>
+        <p class="hero-subtitle">Browse the full library or search for specific tracks</p>
+    </div>
+
+    <div class="search-container">
+        <input type="text" id="searchInput" placeholder="🔎 Start typing a song name..." autocomplete="off">
+        <button id="clearSearch" class="clear-btn" style="display: none;">&times;</button>
+        <div id="dropdown" class="dropdown-content"></div>
+    </div>
+
+    <hr class="glow-divider">
+
+    <div id="statusMessage" class="status-message"></div>
+    <h3 id="resultHeader" class="result-header" style="display: none;"></h3>
+    <div id="resultsContainer" class="results-container" style="display: none;"></div>
+
+    <div id="homeGrid" class="home-grid"></div>
+    <div id="loadingIndicator" class="loading-indicator">Loading more tracks...</div>
+
+    <script src="{{ url_for('static', filename='main.js') }}"></script>
+</body>
+</html>

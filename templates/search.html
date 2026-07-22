@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bollywood Music AI - Search</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="hero-container">
+        <h1 class="hero-title">Bollywood Music AI</h1>
+        <p class="hero-subtitle">Discover tracks powered by content & NLP similarity</p>
+    </div>
+
+    <div class="search-container">
+        <input type="text" id="searchInput" placeholder="🔎 Start typing a song name..." autocomplete="off">
+        <div id="dropdown" class="dropdown-content"></div>
+    </div>
+
+    <div id="statusMessage" class="status-message"></div>
+    
+    <h3 id="resultHeader" class="result-header" style="display: none;"></h3>
+    <div id="resultsContainer" class="results-container"></div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
